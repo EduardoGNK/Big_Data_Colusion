@@ -1,0 +1,17 @@
+modelo,n_obs,fit_med_seg,fit_std_seg,score_med_seg,total_med_seg,peak_mem_mb
+Isolation Forest,2000,2.631,0.145,0.081,2.712,1.14
+Isolation Forest,5000,2.725,0.045,0.109,2.835,2.06
+Isolation Forest,10000,2.708,0.055,0.149,2.856,3.42
+Isolation Forest,20000,2.803,0.033,0.246,3.049,6.07
+Isolation Forest,40000,3.707,0.078,0.447,4.128,9.71
+Isolation Forest,80000,3.658,0.061,0.808,4.462,20.81
+Isolation Forest,160000,3.664,0.042,2.17,5.905,38.43
+Isolation Forest,400000,4.0,0.134,4.765,8.765,88.63
+Isolation Forest,800000,4.284,0.064,9.28,13.564,180.39
+Isolation Forest,1254923,4.873,0.077,12.546,17.264,298.31
+One-Class SVM (RBF),2000,0.011,0.182,0.014,0.026,0.06
+One-Class SVM (RBF),5000,0.049,0.004,0.06,0.109,0.16
+One-Class SVM (RBF),10000,0.182,0.018,0.269,0.471,0.31
+One-Class SVM (RBF),20000,0.519,0.055,0.76,1.319,0.61
+One-Class SVM (RBF),40000,2.035,0.013,2.92,4.975,1.22
+One-Class SVM (RBF),80000,45.953,17.303,11.164,56.898,2.45

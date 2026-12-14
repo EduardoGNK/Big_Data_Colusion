@@ -1,0 +1,6 @@
+variante,jaccard_ocsvm_vs_base_2pct,spearman_ocsvm_vs_base,jaccard_if_vs_base_2pct,spearman_if_vs_base,jaccard_ocsvm_vs_if_en_variante,spearman_ocsvm_vs_if
+Mercado Nivel 2 puro (sin Nivel 1),0.2346,0.6202,0.2966,0.7716,0.3223,
+Sin covariable log(n_ofertas),0.3629,0.4032,0.8605,0.7744,0.2678,
+Subperiodo 2011-2013 (ONU 51),,,,,0.3272,0.3495
+Subperiodo 2014-2015 (ONU 51),,,,,0.2953,0.389
+Solo ONU 42 (Insumos medicos),,,,,0.3361,0.3898

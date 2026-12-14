@@ -1,0 +1,10 @@
+track,n_obs,q_pct,k_alertas,consenso,solo_ocsvm,solo_if,jaccard,spearman_rho,kendall_tau
+"Track A: Exacto ONU 51 (n=20,000)",20000,1%,200,83,117,117,0.2618,0.1671,0.099
+"Track A: Exacto ONU 51 (n=20,000)",20000,2%,400,183,217,217,0.2966,0.1671,0.099
+"Track A: Exacto ONU 51 (n=20,000)",20000,5%,1000,365,635,635,0.2232,0.1671,0.099
+"Track B: Universo completo (n=1,254,923)",1254923,1%,12549,6049,6500,6500,0.3175,0.3799,0.2552
+"Track B: Universo completo (n=1,254,923)",1254923,2%,25098,12513,12585,12585,0.3321,0.3799,0.2552
+"Track B: Universo completo (n=1,254,923)",1254923,5%,62746,25337,37409,37409,0.253,0.3799,0.2552
+Track B (solo ONU 51 dentro del universo),478502,1%,4785,2120,2665,2665,0.2846,0.3629,0.245
+Track B (solo ONU 51 dentro del universo),478502,2%,9570,4618,4952,4952,0.318,0.3629,0.245
+Track B (solo ONU 51 dentro del universo),478502,5%,23925,9451,14474,14474,0.2461,0.3629,0.245

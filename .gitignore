@@ -1,0 +1,21 @@
+# Datos pesados, modelos >100MB y temporales
+data/
+results/models/
+docs/tmp_*.txt
+
+# Clave secreta HMAC y tabla de correspondencia de proveedores (NUNCA subir a Git)
+data/private_keys/
+*.key
+*.env
+
+# Python / Spark / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+tools/
+spark-warehouse/
+metastore_db/
+derby.log
+.DS_Store
+Thumbs.db

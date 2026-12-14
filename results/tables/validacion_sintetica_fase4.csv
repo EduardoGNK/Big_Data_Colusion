@@ -1,0 +1,7 @@
+escenario_sintetico,modelo,n_fondo,n_inyectados,auroc_sintetico,rec_top_1pct,rec_top_2pct,rec_top_5pct
+S1_cover_bidding_concentrado,One-Class SVM,20000,200,0.5557,0.05,0.145,0.15
+S1_cover_bidding_concentrado,Isolation Forest,20000,200,0.9507,0.0,0.035,0.525
+S2_brecha_y_dispersion_extrema,One-Class SVM,20000,200,0.8145,0.02,0.08,0.185
+S2_brecha_y_dispersion_extrema,Isolation Forest,20000,200,0.9584,0.0,0.045,0.62
+S3_mixto_50_50,One-Class SVM,20000,200,0.7458,0.05,0.17,0.24
+S3_mixto_50_50,Isolation Forest,20000,200,0.9575,0.0,0.05,0.6

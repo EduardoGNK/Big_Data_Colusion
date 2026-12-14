@@ -1,0 +1,10 @@
+etapa,conteo
+1. Filas brutas todo ChileCompra (PySpark),37500735
+2. Filas ONU 51 (Medicamentos) + ONU 42 (Insumos),14711164
+3. Filas Adjudicada + Oferta Aceptada + Claves validas,13450751
+4. Filas Moneda CLP/UF + Monto unitario > 0,12172012
+5. Filas consolidadas (1 oferta por item y oferente),11967473
+6. Items unicos consolidados,2097958
+"7. Items ideales (>=3 oferentes, 1 ganadora, >=2 perdedoras)",1388039
+"8. Items multi-ganadora (>=3 oferentes, >1 ganadora, >=2 perd.)",11401
+9. Items sin ganadora marcada (>=3 oferentes),163472

@@ -1,0 +1,10 @@
+modelo,q_pct,jaccard_media,jaccard_std,spearman_media,spearman_std
+"IF (Track A, n=20k)",1%,0.7182,0.0617,0.9833,0.0031
+"IF (Track B, universo completo)",1%,0.6579,0.1239,0.9837,0.003
+"OCSVM (Track B, 5 submuestras 20k)",1%,0.7713,0.0207,0.9708,0.0075
+"IF (Track A, n=20k)",2%,0.9107,0.0084,0.9833,0.0031
+"IF (Track B, universo completo)",2%,0.8448,0.0344,0.9837,0.003
+"OCSVM (Track B, 5 submuestras 20k)",2%,0.716,0.0337,0.9708,0.0075
+"IF (Track A, n=20k)",5%,0.886,0.0147,0.9833,0.0031
+"IF (Track B, universo completo)",5%,0.8614,0.017,0.9837,0.003
+"OCSVM (Track B, 5 submuestras 20k)",5%,0.7696,0.0246,0.9708,0.0075

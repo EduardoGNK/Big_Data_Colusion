@@ -1,0 +1,8 @@
+pyspark>=3.5
+pandas
+numpy
+pyarrow
+scikit-learn
+scipy
+matplotlib
+requests

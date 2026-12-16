@@ -21,7 +21,11 @@ Las alertas son señales de prioridad para revisión, **no prueba de colusión**
 | `mejoras_colusion/` | Diagnóstico y experimentos con datos simulados |
 
 ## Orden de ejecución
-Fase 0 (pasos 1–6) → Fase 1 (pasos 1–4) → Fase 2 → Fase 3 → Fase 3b → Fase 4 → Fase 5.
+Fase 0 (pasos 1–6) → Fase 1 (pasos 1–4) → Fase 2 → Fase 2b → Fase 3 → Fase 3b → Fase 3c → Fase 4 → Fase 4b → Fase 5.
+
+- `fase2b` (PySpark): CV total y Relative Distance por ítem.
+- `fase3c`: metodología mejorada (alertas orientadas al lado CV bajo, SVM calibrado, regla simple como línea base). Conserva Fase 3 intacta.
+- `fase4b`: compara reglas simples, SVM, IF y ensamble contra los casos de Cenabast (etiquetas débiles).
 Los datos se descargan de `https://transparenciachc.blob.core.windows.net/lic-da/[año]-[mes].zip`.
 
 ## Alcance actual
